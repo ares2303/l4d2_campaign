@@ -1,0 +1,11 @@
+"Phrases"
+{
+	"Rescue_Tag"
+	{
+		"en"		"Rescue Gear"
+	}
+	"Rescue_Gear_Delivered"
+	{
+		"en"		"Emergency rescue equipment has been delivered to your inventory!"
+	}
+}
